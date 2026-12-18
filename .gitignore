@@ -1,0 +1,35 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.DS_Store
+
+# Local experiment inputs, checkpoints and outputs
+data/
+datasets/
+P10-data/
+runs/
+P10-runs/
+checkpoints/
+weights/
+outputs/
+*.npz
+*.npy
+*.mat
+*.h5
+*.hdf5
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.log
+
+# Local credentials and configuration
+.env
+.env.*

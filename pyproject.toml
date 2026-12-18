@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cs5-p10"
+version = "0.1.0"
+description = "P10 source-only compositional fault diagnosis with A evidence and fixed-tree belief propagation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24,<2",
+    "scipy>=1.10,<2",
+    "torch>=2.2,<3",
+]
+
+[project.scripts]
+p10 = "p10.cli:main"
+
+[tool.setuptools]
+package-dir = { p10 = "src" }
+packages = [
+    "p10",
+    "p10.inputs",
+    "p10.features",
+    "p10.models",
+    "p10.teacher",
+    "p10.training",
+    "p10.deployment",
+    "p10.evaluation",
+    "p10.validation",
+]
