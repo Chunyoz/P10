@@ -2,6 +2,8 @@
 
 P10 使用 B01 左证据与 D31-A 原生四位 logits，经固定 B0 原树的精确 BP 生成软标签，蒸馏到冻结 R00 的 192 维特征与四位线性学生。部署按单窗独立输出四位故障码（Direct16）。
 
+预训练权重：[ModelScope · chunyo/P10](https://modelscope.cn/models/chunyo/P10)
+
 ## 1. 安装
 
 Python 3.10+，推荐 CUDA，亦支持 CPU 和 macOS MPS。
